@@ -1,0 +1,5 @@
+# Python packages used by the original Windows experiment and chart script.
+# Versions were not recorded. Offline summary validation needs only Python.
+pymonetdb
+matplotlib
+numpy
